@@ -1,0 +1,24 @@
+{
+  "name": "express-js-crash-course",
+  "version": "1.0.0",
+  "description": "A repository just in case for the Express JS Crash Course",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Chanceagora/express-js-crash-course.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Chanceagora/express-js-crash-course/issues"
+  },
+  "homepage": "https://github.com/Chanceagora/express-js-crash-course#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
